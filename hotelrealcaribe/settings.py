@@ -165,4 +165,4 @@ DEFAULT_FROM_EMAIL = 'Hotel Gran Torino <jhoanortizs27@gmail.com>'
 
 
 MEDIA_URL = '/media/'
-MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+MEDIA_ROOT = Path(os.environ.get('MEDIA_ROOT', BASE_DIR / 'media'))
